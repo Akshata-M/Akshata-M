@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hello, I'm Akshata Kuna! 👋
 
-<!--
-**Akshata-M/Akshata-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst Enthusiast | SQL | Power BI | Excel | Python
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have a professional background in Software Testing, particularly in the Banking domain, and am now expanding my expertise in Data Analytics.
+
+I am passionate about exploring datasets, solving business problems, discovering meaningful patterns, and transforming raw data into actionable insights through data visualization and reporting.
+
+### 💻 Technical Skills
+
+- **Database:** SQL, MySQL
+- **Visualization:** Power BI
+- **Data Analysis:** Microsoft Excel, Python
+- **Core Concepts:** Statistics, Data Cleaning, EDA
+- **Reporting:** Interactive Dashboards & Data Visualization
+
+### 🚀 Projects & Portfolio
+
+**1. Supply Chain Analysis**
+- Explored supply chain data to understand operational performance.
+- Evaluated logistics and supplier performance.
+- Developed interactive dashboards using Power BI.
+
+**2. Medical Data History Analysis**
+- Explored healthcare datasets to identify important patterns.
+- Analyzed medical data and derived meaningful observations.
+- Applied data analysis techniques to understand trends.
+
+**3. Profit Analysis & Prediction**
+- Examined sales and profitability trends.
+- Identified factors affecting business performance.
+- Used Power BI, MySQL, Excel and Orange for analysis.
+
+### 🌟 Professional Background
+
+- Experience in Software Manual Testing.
+- Worked on Banking Applications and functional testing.
+- Familiar with test case design, execution and defect tracking.
+- Currently developing expertise in Data Analytics and Business Intelligence.
+
+### 🤝 Let's Connect
+
+- LinkedIn: https://www.linkedin.com/in/akshata-shriniwas-machal-236aa6179/
+- Email: akshatakuna@gmail.com
+
+### 📊 GitHub Portfolio
+
+Here I share my learning journey, data analytics projects, dashboards, and practical work.
+
+**Thank you for visiting my profile!**
