@@ -33,12 +33,14 @@ I am passionate about exploring datasets, solving business problems, discovering
 - Identified factors affecting business performance.
 - Used Power BI, MySQL, Excel and Orange for analysis.
 
-### 🌟 Professional Background
+### 💼 Professional Experience
 
-- Experience in Software Manual Testing.
-- Worked on Banking Applications and functional testing.
-- Familiar with test case design, execution and defect tracking.
-- Currently developing expertise in Data Analytics and Business Intelligence.
+- **Tata Consultancy Services (TCS)** – Worked as an Assistant System Engineer in Software Manual Testing, with exposure to Banking Applications, Functional Testing, Test Case Execution and Defect Management.
+- **Mutual Fund Distributor** – AMFI Registered Mutual Fund Distributor with experience in client relationship management, mutual fund products and financial services.
+
+### 🎯 Career Objective
+
+Transitioning into Data Analytics by combining my IT background, banking-domain knowledge and analytical skills to generate meaningful business insights and support data-driven decisions.
 
 ### 🤝 Let's Connect
 
