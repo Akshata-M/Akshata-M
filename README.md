@@ -1,6 +1,6 @@
 # Hello, I'm Akshata Kuna! 👋
 
-### Data Analyst Enthusiast | SQL | Power BI | Excel | Python
+### Aspiring Data Analyst  | SQL | Power BI | Excel | Python
 
 Welcome to my GitHub profile!
 
